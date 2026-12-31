@@ -43,7 +43,8 @@ Working through a structured path, one phase at a time:
 ### Featured work
 
 - **[linux-health-check](https://github.com/mramin01/linux-health-check)** — a Bash health-check script for Linux servers: disk, RAM/swap, load, failed systemd services, listening ports, and failed logins, with OK/WARN/CRIT thresholds and monitoring-friendly exit codes.
-- **[n8n-gemini-telegram-bot](https://github.com/mramin01/n8n-gemini-telegram-bot)** — a smart Telegram assistant powered by Google Gemini and n8n.
+- **[incident-manager](https://github.com/mramin01/incident-manager)** — an enterprise incident management app built with React and TypeScript: severity tracking, timelines, MTTR dashboard, and CSV/JSON export.
+- **[monitoring-stack](https://github.com/mramin01/monitoring-stack)** — a ready-to-run Prometheus, Grafana, and Alertmanager stack with dashboards and alert rules.
 
 ---
 
